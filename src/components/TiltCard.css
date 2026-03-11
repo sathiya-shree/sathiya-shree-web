@@ -1,0 +1,11 @@
+.tilt-card {
+  position: relative;
+  transition: transform .15s ease, box-shadow .3s;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.tilt-card:hover { box-shadow: 0 24px 60px rgba(0,0,0,.35), 0 0 40px var(--gold-d); }
+.tilt-shine {
+  position: absolute; inset: 0; pointer-events: none; z-index: 10;
+  border-radius: inherit; transition: background .1s;
+}

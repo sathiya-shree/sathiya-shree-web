@@ -1,0 +1,8 @@
+.theme-toggle {
+  display: flex; align-items: center; justify-content: center;
+  width: 38px; height: 38px;
+  border: 1px solid var(--border2); background: none;
+  color: var(--muted); border-radius: 50%;
+  transition: all .3s;
+}
+.theme-toggle:hover { border-color: var(--gold); color: var(--gold); background: var(--gold-d); transform: rotate(20deg); }
