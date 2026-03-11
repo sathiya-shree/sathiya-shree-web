@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sathiya-shree-web/static/css/main.f70cfd65.css",
+    "main.js": "/sathiya-shree-web/static/js/main.1f877fae.js",
+    "index.html": "/sathiya-shree-web/index.html",
+    "main.f70cfd65.css.map": "/sathiya-shree-web/static/css/main.f70cfd65.css.map",
+    "main.1f877fae.js.map": "/sathiya-shree-web/static/js/main.1f877fae.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f70cfd65.css",
+    "static/js/main.1f877fae.js"
+  ]
+}
